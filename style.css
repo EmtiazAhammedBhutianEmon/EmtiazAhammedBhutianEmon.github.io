@@ -23,7 +23,7 @@
   /* Fonts (also listed in the Google Fonts link in index.html) */
   --serif: 'Newsreader', Georgia, serif;
   --sans: 'IBM Plex Sans', system-ui, sans-serif;
-  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --mono: 'IBM Plex Sans', system-ui, sans-serif; /* labels use the body font for a calmer look */
 }
 
 /* =========================================================
@@ -460,3 +460,85 @@ footer {
 .milestone p { font-size: .9rem; color: var(--ink-soft); }
 
 @media (max-width: 980px) { .threads { grid-template-columns: 1fr; } .thread .viz { aspect-ratio: 2.4 / 1; } }
+
+/* =========================================================
+   CALM LAYER
+   Fewer lines, badges and font changes. Animations untouched.
+   ========================================================= */
+body { background-image:
+  linear-gradient(rgba(2, 132, 199, .035) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(2, 132, 199, .035) 1px, transparent 1px); }
+
+/* labels: one quiet style everywhere */
+nav ul a, .sec-head, .abstract h4, .keywords b, .btn, .paper-head,
+.project .meta, .methods dt, .thread .tno, .filters button, .milestone .tag, .channels small,
+.booktabs thead th, .coursework b, .legend { letter-spacing: .08em; font-weight: 500; }
+.btn { letter-spacing: .04em; text-transform: none; font-size: .92rem; border-radius: 100px; }
+.paper-head { border-bottom: 0; padding-bottom: 0; margin-bottom: 28px; }
+
+/* section heads without rules */
+.sec-head .rule { display: none; }
+.sec-head .no { color: var(--ink-soft); font-weight: 400; }
+
+/* intro: no drop cap */
+.intro-text p.lead::first-letter { font-size: inherit; float: none; margin: 0; color: inherit; font-weight: inherit; line-height: inherit; }
+
+/* round photo frame */
+.portrait { max-width: 340px; }
+.portrait .ring { border-radius: 50%; padding: 5px; }
+.portrait .photo { border-radius: 50%; aspect-ratio: 1 / 1; }
+.portrait img { object-position: 50% 24%; }
+.portrait figcaption { text-align: center; }
+
+/* table: light rules only */
+.booktabs thead th { border-top: 0; border-bottom: 1px solid var(--line); }
+.booktabs tr:last-child td { border-bottom: 0; }
+
+/* research projects: space instead of lines */
+.project { border-top: 0; padding: 48px 0; }
+.project:last-child { border-bottom: 0; }
+.methods { border-top: 0; row-gap: 4px; }
+.methods dt, .methods dd { border-bottom: 0; padding: 6px 0; }
+.methods dt { padding-top: 9px; }
+
+/* honours */
+ol.refs { border-top: 0; }
+ol.refs li { padding: 26px 0; }
+ol.refs li:last-child { border-bottom: 0; }
+.honour { background: none; color: var(--water); padding: 0; border-radius: 0; font-size: .78rem; text-transform: none; letter-spacing: .02em; font-weight: 600; }
+
+/* experience */
+.log { border-top: 0; }
+.log .entry { padding: 26px 0; }
+.log .entry:last-child { border-bottom: 0; }
+
+/* methods tiles */
+.el { border-top-width: 2px; border-radius: 10px; }
+.coursework { border-top: 0; padding-top: 0; }
+
+/* beyond the CV */
+.milestone::before { display: none; }
+
+/* contact */
+.channels { border-top: 0; }
+.channels a { border-right: 0; padding-left: 0; }
+.channels a + a { padding-left: 0; }
+.channels a:hover { background: none; opacity: .85; }
+footer { border-top: 1px solid rgba(255, 255, 255, .18); }
+
+/* research interests: open layout with fixed height panels */
+.threads { gap: 36px; }
+.thread { background: none; border: 0; border-radius: 0; overflow: visible; }
+.thread:hover { transform: none; box-shadow: none; }
+.thread .viz { aspect-ratio: auto; height: 170px; border-radius: 18px; overflow: hidden; }
+.thread .viz svg { width: 100%; height: 100%; }
+.thread .body { padding: 22px 2px 0; }
+.thread p { margin-bottom: 14px; }
+.status { padding: 0; background: none; border: 0; font-size: .82rem; color: var(--ink-soft); letter-spacing: 0; }
+.status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+.status.on::before { background: #10b981; }
+.status.dev::before { background: var(--sand); }
+@media (max-width: 980px) { .thread .viz { height: 150px; } .threads { gap: 44px; } }
+@media (max-width: 640px) {
+  .channels a, .channels a + a { border-bottom: 0; padding: 14px 0; }
+}
