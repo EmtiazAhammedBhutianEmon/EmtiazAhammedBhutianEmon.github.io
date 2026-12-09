@@ -3,105 +3,295 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name | Portfolio</title>
-  <!-- Fonts: pick others at fonts.google.com, then change the names in style.css -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <title>Emtiaz Ahammed Bhutian Emon | Chemical Engineering and Polymer Science</title>
+  <meta name="description" content="Chemical Engineering and Polymer Science researcher at SUST working on water treatment membranes and biodegradable superabsorbents.">
+  <meta property="og:title" content="Emtiaz Ahammed Bhutian Emon">
+  <meta property="og:description" content="Polymers that clean water. Materials grown from waste.">
+  <meta property="og:image" content="photo.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>">
+  <!-- Fonts: choose others at fonts.google.com, then update the names at the top of style.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ===== MENU ===== -->
-  <nav>
-    <a href="#" class="logo">YourName</a>
+  <!-- ================= MENU ================= -->
+  <nav id="nav">
+    <a href="#top" class="mark">E. Emon</a>
     <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
+      <li class="hide-sm"><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li class="hide-sm"><a href="#journey">Journey</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 
-  <!-- ===== TOP SECTION ===== -->
-  <section class="hero">
-    <p class="hello">Hi, my name is</p>
-    <h1>Your Name</h1>
-    <p>I'm a designer / developer / student who loves building things. Write one or two sentences about yourself here.</p>
-    <a href="#projects" class="button">See my work</a>
-  </section>
-
-  <!-- ===== ABOUT ===== -->
-  <section id="about" class="fade">
-    <h2>About me</h2>
-    <div class="about-grid">
-      <!-- Upload your photo to GitHub as photo.jpg, then change the src to "photo.jpg" -->
-      <img src="https://placehold.co/400x400/6c5ce7/ffffff?text=Your+Photo" alt="My photo">
+  <!-- ================= HERO ================= -->
+  <header class="hero" id="top">
+    <div class="wrap">
       <div>
-        <p>Tell your story here. Where you're from, what you studied, what you enjoy working on.</p>
-        <p>Add a second paragraph about your goals or what you're looking for.</p>
-        <div class="skills">
-          <span>Skill one</span>
-          <span>Skill two</span>
-          <span>Skill three</span>
-          <span>Skill four</span>
+        <p class="coords">SYLHET &nbsp;·&nbsp; 24.91° N &nbsp;91.83° E</p>
+        <h1>Emtiaz Ahammed <em>Bhutian Emon</em></h1>
+        <p class="lede">Chemical engineer in the making. I design <strong>polymers that clean water</strong> and grow <strong>new materials from agricultural waste</strong>.</p>
+        <div class="actions">
+          <a href="#research" class="btn solid">Explore my research <span class="arrow">→</span></a>
+          <a href="cv.pdf" class="btn ghost" target="_blank">Download CV</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="ring"></div>
+        <div class="blob"><img src="photo.jpg" alt="Portrait of Emtiaz Ahammed Bhutian Emon"></div>
+        <div class="tag"><span class="dot"></span>In the membrane lab at SUST</div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">SCROLL<span></span></div>
+
+    <div class="waves" aria-hidden="true">
+      <svg class="w1" viewBox="0 0 2880 140" preserveAspectRatio="none"><path fill="#9ccfd0" d="M0 60 C240 20 480 20 720 60 S1200 100 1440 60 S1920 20 2160 60 S2640 100 2880 60 V140 H0Z"/></svg>
+      <svg class="w2" viewBox="0 0 2880 140" preserveAspectRatio="none"><path fill="#6f9a7a" d="M0 85 C240 55 480 115 720 85 S1200 55 1440 85 S1920 115 2160 85 S2640 55 2880 85 V140 H0Z"/></svg>
+      <svg class="w3" viewBox="0 0 2880 140" preserveAspectRatio="none"><path fill="#f2f5f1" d="M0 105 C240 85 480 85 720 105 S1200 125 1440 105 S1920 85 2160 105 S2640 125 2880 105 V140 H0Z"/></svg>
+    </div>
+  </header>
+
+  <!-- ================= 01 ABOUT ================= -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="label reveal"><span class="num">01</span>Source</div>
+      <h2 class="reveal">I work where <em>water</em> meets <em>materials</em>.</h2>
+
+      <div class="about">
+        <div class="reveal">
+          <p>I study Chemical Engineering and Polymer Science at Shahjalal University of Science and Technology. In the lab I build ultrafiltration membranes that resist fouling and keep clean water flowing.</p>
+          <p>I also lead a grant funded project that turns sugarcane bagasse into biodegradable superabsorbent hydrogels. That work grew into EcoNappy, a venture I co-founded to bring plant based absorbents into everyday hygiene products.</p>
+          <p class="soft">I like problems that start at a lab bench and end in someone's home. Clean water and less plastic are where I plan to spend my career.</p>
+        </div>
+        <dl class="facts reveal">
+          <div><dt>Degree</dt><dd>B.Sc. Chemical Engineering and Polymer Science</dd></div>
+          <div><dt>University</dt><dd>SUST, Sylhet</dd></div>
+          <div><dt>Graduating</dt><dd>June 2027</dd></div>
+          <div><dt>CGPA</dt><dd>3.36 / 4.00</dd></div>
+          <div><dt>Focus</dt><dd>Membranes · Biopolymers</dd></div>
+        </dl>
+      </div>
+
+      <div class="numbers reveal">
+        <div><b>2</b><span>active research projects</span></div>
+        <div><b>3</b><span>national poster honours</span></div>
+        <div><b>13 g/g</b><span>peak Bio-SAP absorbency</span></div>
+        <div><b>200+</b><span>students reached through AIChE</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 02 RESEARCH ================= -->
+  <section class="block research-bg" id="research">
+    <div class="wrap">
+      <div class="label reveal"><span class="num">02</span>Currents</div>
+      <h2 class="reveal">Two problems I am working on <em>right now</em>.</h2>
+
+      <div class="research">
+
+        <article class="study reveal">
+          <div class="meta">
+            <span class="role">Undergraduate Researcher</span><br>
+            May 2026 → Present<br>
+            Dept. of CEP, SUST
+          </div>
+          <div>
+            <h3>Anti-fouling ultrafiltration membranes</h3>
+            <p>Membranes clog. I engineer surfaces that push back.</p>
+            <ul>
+              <li>Fabricated PES/PVDF blend membranes by wet phase inversion across four blend ratios to find the most stable and permeable formulation.</li>
+              <li>Modified surfaces with PEI and NaOH hydrolysis to tune hydrophilicity and fouling resistance.</li>
+              <li>Measured water permeability plus BSA and dye rejection in dead end cells using resistance in series modeling.</li>
+              <li>Characterized structure with porometry, FTIR, SEM, TGA and tensile testing.</li>
+            </ul>
+            <div class="chips"><span>Phase inversion</span><span>PES/PVDF</span><span>PEI modification</span><span>Flux recovery</span><span>SEM</span><span>FTIR</span></div>
+          </div>
+        </article>
+
+        <article class="study reveal">
+          <div class="meta">
+            <span class="role">Research Lead</span><br>
+            Nov 2025 → Present<br>
+            Funded by H&amp;M Foundation
+          </div>
+          <div>
+            <h3>Bio superabsorbents from sugarcane waste</h3>
+            <p>Diapers depend on fossil based polymers. We are growing a replacement from bagasse.</p>
+            <ul>
+              <li>Extracted purified cellulose from sugarcane bagasse through alkaline hydrogen peroxide pulping.</li>
+              <li>Synthesized carboxymethyl cellulose and crosslinked it with citric acid into Bio-SAP hydrogels.</li>
+              <li>Reached 11 to 13 g/g absorbency in deionized water.</li>
+              <li>Verified conversion by FTIR and confirmed hygiene grade safety with EDXRF chlorine analysis.</li>
+            </ul>
+            <div class="chips"><span>Cellulose extraction</span><span>CMC synthesis</span><span>Citric acid crosslinking</span><span>EDXRF</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03 RECOGNITION ================= -->
+  <section class="block" id="recognition">
+    <div class="wrap">
+      <div class="label reveal"><span class="num">03</span>Recognition</div>
+      <h2 class="reveal">Ideas that held up in front of a <em>jury</em>.</h2>
+
+      <div class="posters">
+        <div class="poster reveal">
+          <span class="award">2nd Best Poster</span>
+          <h3>Rice Husk Biochar/Alginate Composite as a Low Cost Photothermal Material for Solar Interfacial Water Evaporation</h3>
+          <p>3rd Student Research Conference<br>Leading University · Aug 2026</p>
+        </div>
+        <div class="poster reveal">
+          <span class="award">1st Runner Up</span>
+          <h3>Microalgal Cultivation for Industrial Wastewater Remediation and Biodiesel Feedstock Production</h3>
+          <p>NCI National Poster Competition<br>Jahangirnagar University · Nov 2025</p>
+        </div>
+        <div class="poster reveal">
+          <span class="award">National Finalist</span>
+          <h3>Bio-Desalination via Microalgal Dynamics for Water Scarcity in Coastal Bangladesh</h3>
+          <p>National Coastal Convention<br>Dhaka · Dec 2025</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== PROJECTS (copy a whole <div class="card">...</div> block to add more) ===== -->
-  <section id="projects" class="fade">
-    <h2>Projects</h2>
-    <div class="projects-grid">
+  <!-- ================= 04 JOURNEY ================= -->
+  <section class="block research-bg" id="journey">
+    <div class="wrap">
+      <div class="label reveal"><span class="num">04</span>Flow</div>
+      <h2 class="reveal">From lab bench to <em>plant floor</em>.</h2>
 
-      <div class="card">
-        <img src="https://placehold.co/600x360/1a1a24/6c5ce7?text=Project+1" alt="Project 1">
-        <div class="card-body">
-          <h3>Project One</h3>
-          <p>A short description of what this project is and what you did.</p>
-          <a href="#">View project →</a>
+      <div class="river" id="river">
+        <div class="stream"><i id="streamFill"></i></div>
+
+        <div class="stop reveal">
+          <span class="when">OCT 2026</span>
+          <h3>Industrial Trainee</h3>
+          <p class="where">Training Institute for Chemical Industries · Narshingdi</p>
+          <p>Four weeks operating pilot scale heat exchangers, distillation columns and CSTRs. Hands on with process control, sensor calibration and plant safety.</p>
+        </div>
+
+        <div class="stop reveal">
+          <span class="when">DEC 2025</span>
+          <h3>Industrial Trainee</h3>
+          <p class="where">Super Petrochemical Limited · Chittagong</p>
+          <p>A week inside an active refinery observing fractionation columns, quality control and hazardous chemical handling.</p>
+        </div>
+
+        <div class="stop reveal">
+          <span class="when">JUN 2025 → PRESENT</span>
+          <h3>Co-Founder and R&amp;D Lead</h3>
+          <p class="where">EcoNappy · Bio-superabsorbent venture</p>
+          <p>Directing the research roadmap that scales bagasse into biodegradable absorbents. Secured equity free MVP funding and incubation through the H&amp;M Foundation and Needle Innovation Challenge 3.0.</p>
+        </div>
+
+        <div class="stop reveal">
+          <span class="when">MAY 2025 → DEC 2025</span>
+          <h3>Senior Executive</h3>
+          <p class="where">SUST Student Chapter of AIChE</p>
+          <p>Led editorial direction and design for the chapter's first newsletter, reaching more than 200 members.</p>
         </div>
       </div>
-
-      <div class="card">
-        <img src="https://placehold.co/600x360/1a1a24/6c5ce7?text=Project+2" alt="Project 2">
-        <div class="card-body">
-          <h3>Project Two</h3>
-          <p>A short description of what this project is and what you did.</p>
-          <a href="#">View project →</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="https://placehold.co/600x360/1a1a24/6c5ce7?text=Project+3" alt="Project 3">
-        <div class="card-body">
-          <h3>Project Three</h3>
-          <p>A short description of what this project is and what you did.</p>
-          <a href="#">View project →</a>
-        </div>
-      </div>
-
     </div>
   </section>
 
-  <!-- ===== CONTACT ===== -->
-  <section id="contact" class="contact fade">
-    <h2>Get in touch</h2>
-    <p>I'm open to new opportunities. Feel free to send me a message!</p>
-    <a href="mailto:you@example.com" class="button">Say hello</a>
-    <div class="socials">
-      <a href="https://github.com/your-username">GitHub</a>
-      <a href="https://linkedin.com/in/your-username">LinkedIn</a>
-      <a href="https://instagram.com/your-username">Instagram</a>
+  <!-- ================= 05 TOOLKIT ================= -->
+  <section class="block" id="toolkit">
+    <div class="wrap">
+      <div class="label reveal"><span class="num">05</span>Toolkit</div>
+      <h2 class="reveal">The <em>tools</em> I reach for.</h2>
+
+      <div class="toolkit">
+        <div class="kit reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s6 6.6 6 11.3a6 6 0 0 1-12 0c0-4.7 6-11.3 6-11.3z"/></svg></div>
+          <h3>Membranes and Separations</h3>
+          <ul>
+            <li>Phase inversion casting</li>
+            <li>Polymer solution chemistry</li>
+            <li>Dead end filtration rigs</li>
+            <li>Anti-fouling strategies</li>
+            <li>Chemical crosslinking</li>
+          </ul>
+        </div>
+        <div class="kit reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg></div>
+          <h3>Characterization</h3>
+          <ul>
+            <li>Scanning Electron Microscopy</li>
+            <li>FTIR Spectroscopy</li>
+            <li>Thermogravimetric Analysis</li>
+            <li>Capillary Flow Porometry</li>
+            <li>Universal Testing Machine</li>
+          </ul>
+        </div>
+        <div class="kit reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-6"/></svg></div>
+          <h3>Simulation and Modeling</h3>
+          <ul>
+            <li>MATLAB and Simulink</li>
+            <li>Aspen Plus (basic)</li>
+            <li>Aspen HYSYS (basic)</li>
+            <li>Python (basic)</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="coursework reveal"><b>Coursework</b>Mass Transfer · Reaction Engineering · Fluid Dynamics · Thermodynamics · Polymer Characterization · Polymer Processing</p>
     </div>
   </section>
 
-  <footer>© 2026 Your Name</footer>
+  <!-- ================= 06 CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="waves" aria-hidden="true">
+      <svg class="w3" viewBox="0 0 2880 140" preserveAspectRatio="none"><path fill="#f2f5f1" d="M0 105 C240 85 480 85 720 105 S1200 125 1440 105 S1920 85 2160 105 S2640 125 2880 105 V140 H0Z"/></svg>
+    </div>
+    <div class="wrap">
+      <div class="label reveal"><span class="num">06</span>Confluence</div>
+      <h2 class="reveal">Let's build something <em>cleaner</em>.</h2>
 
-  <!-- Smooth fade-in animation (no need to edit) -->
+      <div class="lines reveal">
+        <a href="mailto:emtiaza65@gmail.com"><small>Email</small><span>emtiaza65@gmail.com</span></a>
+        <a href="https://linkedin.com/in/emtiaz-ahammed-emon" target="_blank"><small>LinkedIn</small><span>emtiaz-ahammed-emon</span></a>
+        <a href="cv.pdf" target="_blank"><small>Curriculum Vitae</small><span>Download PDF →</span></a>
+      </div>
+
+      <p class="refs">Academic references available on request.</p>
+
+      <footer>
+        <span>© 2026 Emtiaz Ahammed Bhutian Emon</span>
+        <span>Designed in Sylhet · Where rivers meet tea gardens</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Small animations (no need to edit) -->
   <script>
+    // Menu background after scrolling
+    const nav = document.getElementById('nav');
+    const onScroll = () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+      // River timeline fills as you scroll
+      const river = document.getElementById('river');
+      const fill = document.getElementById('streamFill');
+      const r = river.getBoundingClientRect();
+      const progress = (window.innerHeight * 0.7 - r.top) / r.height;
+      fill.style.height = Math.max(0, Math.min(1, progress)) * 100 + '%';
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Fade sections in
     const io = new IntersectionObserver(entries => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('show'); });
-    }, { threshold: 0.15 });
-    document.querySelectorAll('.fade').forEach(el => io.observe(el));
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
   </script>
 </body>
 </html>
