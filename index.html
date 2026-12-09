@@ -3,295 +3,642 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Emtiaz Ahammed Bhutian Emon | Chemical Engineering and Polymer Science</title>
-  <meta name="description" content="Chemical Engineering and Polymer Science researcher at SUST working on water treatment membranes and biodegradable superabsorbents.">
+  <title>Emtiaz Ahammed Bhutian Emon | Membranes, Water and Sustainable Polymers</title>
+  <meta name="description" content="Undergraduate researcher in Chemical Engineering and Polymer Science at SUST developing anti-fouling ultrafiltration membranes and biodegradable superabsorbent hydrogels.">
   <meta property="og:title" content="Emtiaz Ahammed Bhutian Emon">
-  <meta property="og:description" content="Polymers that clean water. Materials grown from waste.">
+  <meta property="og:description" content="Membranes for cleaner water. Biopolymers from agricultural waste.">
   <meta property="og:image" content="photo.jpg">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>">
-  <!-- Fonts: choose others at fonts.google.com, then update the names at the top of style.css -->
+
+  <!-- Fonts. To change them pick new ones at fonts.google.com and update the names at the top of style.css -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- ================= MENU ================= -->
   <nav id="nav">
-    <a href="#top" class="mark">E. Emon</a>
+    <a href="#top" class="mark">E. A. B. Emon<sup>¹</sup></a>
     <ul>
-      <li class="hide-sm"><a href="#about">About</a></li>
+      <li class="opt"><a href="#introduction">Introduction</a></li>
       <li><a href="#research">Research</a></li>
-      <li class="hide-sm"><a href="#journey">Journey</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li class="opt"><a href="#honours">Honours</a></li>
+      <li class="opt"><a href="#experience">Experience</a></li>
+      <li><a href="#correspondence">Contact</a></li>
     </ul>
   </nav>
 
-  <!-- ================= HERO ================= -->
+  <!-- Side index on wide screens -->
+  <ol class="index" id="index">
+    <li><a href="#introduction"><i></i>§1 <span>Introduction</span></a></li>
+    <li><a href="#research"><i></i>§2 <span>Research</span></a></li>
+    <li><a href="#honours"><i></i>§3 <span>Honours</span></a></li>
+    <li><a href="#experience"><i></i>§4 <span>Experience</span></a></li>
+    <li><a href="#methods"><i></i>§5 <span>Methods</span></a></li>
+    <li><a href="#correspondence"><i></i>§6 <span>Contact</span></a></li>
+  </ol>
+
+  <!-- ================= HERO (Fig. 1 live membrane) ================= -->
   <header class="hero" id="top">
-    <div class="wrap">
-      <div>
-        <p class="coords">SYLHET &nbsp;·&nbsp; 24.91° N &nbsp;91.83° E</p>
-        <h1>Emtiaz Ahammed <em>Bhutian Emon</em></h1>
-        <p class="lede">Chemical engineer in the making. I design <strong>polymers that clean water</strong> and grow <strong>new materials from agricultural waste</strong>.</p>
-        <div class="actions">
-          <a href="#research" class="btn solid">Explore my research <span class="arrow">→</span></a>
-          <a href="cv.pdf" class="btn ghost" target="_blank">Download CV</a>
-        </div>
+    <canvas id="membrane" aria-hidden="true"></canvas>
+
+    <div class="wrap hero-content" id="heroContent">
+      <div class="paper-head"><span>Research Portfolio · 2026</span><span>Open Access</span></div>
+
+      <h1>Emtiaz Ahammed Bhutian Emon<sup>1</sup></h1>
+      <p class="affil"><sup>1</sup>Department of Chemical Engineering and Polymer Science, Shahjalal University of Science and Technology, Sylhet, Bangladesh</p>
+
+      <div class="abstract">
+        <h4>Abstract</h4>
+        <p>I develop polymer membranes that purify water and biodegradable materials derived from agricultural waste. My work links materials synthesis with process engineering to turn laboratory results into practical solutions.</p>
       </div>
-      <div class="portrait">
-        <div class="ring"></div>
-        <div class="blob"><img src="photo.jpg" alt="Portrait of Emtiaz Ahammed Bhutian Emon"></div>
-        <div class="tag"><span class="dot"></span>In the membrane lab at SUST</div>
+
+      <div class="keywords">
+        <b>Keywords</b>
+        <span>Ultrafiltration</span><span>Anti-fouling</span><span>Biopolymers</span><span>Hydrogels</span><span>Water treatment</span>
+      </div>
+
+      <div class="actions">
+        <a href="#research" class="btn solid">Read the research <span class="arr">→</span></a>
+        <a href="cv.pdf" class="btn line" target="_blank">Curriculum Vitae · PDF</a>
       </div>
     </div>
 
-    <div class="scroll-hint">SCROLL<span></span></div>
-
-    <div class="waves" aria-hidden="true">
-      <svg class="w1" viewBox="0 0 2880 140" preserveAspectRatio="none"><path fill="#9ccfd0" d="M0 60 C240 20 480 20 720 60 S1200 100 1440 60 S1920 20 2160 60 S2640 100 2880 60 V140 H0Z"/></svg>
-      <svg class="w2" viewBox="0 0 2880 140" preserveAspectRatio="none"><path fill="#6f9a7a" d="M0 85 C240 55 480 115 720 85 S1200 55 1440 85 S1920 115 2160 85 S2640 55 2880 85 V140 H0Z"/></svg>
-      <svg class="w3" viewBox="0 0 2880 140" preserveAspectRatio="none"><path fill="#f2f5f1" d="M0 105 C240 85 480 85 720 105 S1200 125 1440 105 S1920 85 2160 105 S2640 125 2880 105 V140 H0Z"/></svg>
+    <div class="wrap fig-caption">
+      <p><b>Fig. 1</b>Live model of an asymmetric ultrafiltration membrane. Water crosses the selective skin while larger foulants are retained. Move your cursor through the feed to disturb it.</p>
+      <div class="readout">
+        <span>permeate <em id="cntWater">0</em></span>
+        <span>retained <em id="cntFoul">0</em></span>
+      </div>
     </div>
   </header>
 
-  <!-- ================= 01 ABOUT ================= -->
-  <section class="block" id="about">
-    <div class="wrap">
-      <div class="label reveal"><span class="num">01</span>Source</div>
-      <h2 class="reveal">I work where <em>water</em> meets <em>materials</em>.</h2>
+  <main>
 
-      <div class="about">
+  <!-- ================= §1 INTRODUCTION ================= -->
+  <section class="block" id="introduction">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="no">§1</span>Introduction<span class="rule"></span></div>
+      <h2 class="reveal">Engineering materials around <em>water</em>.</h2>
+
+      <div class="intro">
+        <figure class="reveal">
+          <div class="micrograph">
+            <div class="frame"><img src="photo.jpg" alt="Portrait of Emtiaz Ahammed Bhutian Emon"></div>
+            <div class="databar"><span>EMON_E.tif · SUST · 2026</span><span class="scale"><i></i>10 cm</span></div>
+          </div>
+          <figcaption><b>Fig. 2</b>The author. Sylhet, Bangladesh.</figcaption>
+        </figure>
+
+        <div class="intro-text reveal">
+          <p class="lead">I am a fourth year undergraduate in Chemical Engineering and Polymer Science at Shahjalal University of Science and Technology.</p>
+          <p>My research centres on membrane separation. I fabricate PES/PVDF ultrafiltration membranes and engineer their surfaces to resist fouling while sustaining high water permeability.</p>
+          <p>In parallel I lead a grant funded programme that converts sugarcane bagasse into biodegradable superabsorbent hydrogels. This work forms the technical foundation of EcoNappy, a sustainable hygiene venture I co-founded.</p>
+          <p>I welcome research collaborations and graduate opportunities in membrane science, water treatment and sustainable polymers.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap reveal">
+        <p class="caption"><b>Table 1</b>Profile at a glance.</p>
+        <table class="booktabs">
+          <thead><tr><th>Parameter</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr><td>Degree</td><td>B.Sc. in Chemical Engineering and Polymer Science</td></tr>
+            <tr><td>Institution</td><td>Shahjalal University of Science and Technology (SUST)</td></tr>
+            <tr><td>Expected graduation</td><td>June 2027</td></tr>
+            <tr><td>CGPA</td><td>3.36 / 4.00 <span style="color:var(--ink-soft)">(through 6th semester)</span></td></tr>
+            <tr><td>Research areas</td><td>Membrane separation · Biopolymers · Water treatment</td></tr>
+            <tr><td>Recognition</td><td>Three national poster honours · H&amp;M Foundation grant</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= §2 RESEARCH ================= -->
+  <section class="block" id="research">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="no">§2</span>Research<span class="rule"></span></div>
+      <h2 class="reveal">Two active projects. One question: how can polymers do <em>more with less</em>?</h2>
+
+      <!-- Project A -->
+      <article class="project">
         <div class="reveal">
-          <p>I study Chemical Engineering and Polymer Science at Shahjalal University of Science and Technology. In the lab I build ultrafiltration membranes that resist fouling and keep clean water flowing.</p>
-          <p>I also lead a grant funded project that turns sugarcane bagasse into biodegradable superabsorbent hydrogels. That work grew into EcoNappy, a venture I co-founded to bring plant based absorbents into everyday hygiene products.</p>
-          <p class="soft">I like problems that start at a lab bench and end in someone's home. Clean water and less plastic are where I plan to spend my career.</p>
+          <div class="meta"><span class="role">Undergraduate Researcher</span><span>Dept. of CEP, SUST</span><span>May 2026 to present</span></div>
+          <h3>Anti-fouling PES/PVDF ultrafiltration membranes</h3>
+          <p class="summary">Fouling limits the service life of every ultrafiltration membrane. This project develops blend membranes with engineered surfaces that repel proteins and dyes without sacrificing flux.</p>
+          <dl class="methods">
+            <dt>Fabrication</dt><dd>Wet phase inversion of PES/PVDF blends at 50:50, 80:20, 90:10 and 95:5 to identify the optimal miscible formulation.</dd>
+            <dt>Surface</dt><dd>Time controlled PEI grafting and NaOH hydrolysis to tune hydrophilicity and functional group density.</dd>
+            <dt>Performance</dt><dd>Pure water permeability with BSA and dye rejection in dead end cells. Fouling resolved through flux recovery and resistance in series modelling.</dd>
+            <dt>Analysis</dt><dd>Capillary flow porometry, gravimetric porosity, FTIR, SEM, tensile testing and TGA.</dd>
+          </dl>
         </div>
-        <dl class="facts reveal">
-          <div><dt>Degree</dt><dd>B.Sc. Chemical Engineering and Polymer Science</dd></div>
-          <div><dt>University</dt><dd>SUST, Sylhet</dd></div>
-          <div><dt>Graduating</dt><dd>June 2027</dd></div>
-          <div><dt>CGPA</dt><dd>3.36 / 4.00</dd></div>
-          <div><dt>Focus</dt><dd>Membranes · Biopolymers</dd></div>
-        </dl>
-      </div>
-
-      <div class="numbers reveal">
-        <div><b>2</b><span>active research projects</span></div>
-        <div><b>3</b><span>national poster honours</span></div>
-        <div><b>13 g/g</b><span>peak Bio-SAP absorbency</span></div>
-        <div><b>200+</b><span>students reached through AIChE</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= 02 RESEARCH ================= -->
-  <section class="block research-bg" id="research">
-    <div class="wrap">
-      <div class="label reveal"><span class="num">02</span>Currents</div>
-      <h2 class="reveal">Two problems I am working on <em>right now</em>.</h2>
-
-      <div class="research">
-
-        <article class="study reveal">
-          <div class="meta">
-            <span class="role">Undergraduate Researcher</span><br>
-            May 2026 → Present<br>
-            Dept. of CEP, SUST
+        <figure class="figure reveal">
+          <div class="plate">
+            <svg viewBox="0 0 540 330" font-family="IBM Plex Mono, monospace" role="img" aria-label="Schematic cross section of an asymmetric membrane">
+              <!-- feed water -->
+              <g fill="#bfeaf1" opacity=".35">
+                <circle cx="120" cy="40" r="1.6"/><circle cx="210" cy="70" r="1.4"/><circle cx="330" cy="30" r="1.6"/><circle cx="260" cy="90" r="1.3"/><circle cx="160" cy="88" r="1.5"/><circle cx="390" cy="82" r="1.4"/><circle cx="300" cy="60" r="1.2"/><circle cx="60" cy="96" r="1.4"/>
+              </g>
+              <!-- foulants resting on surface -->
+              <g fill="#d6a866">
+                <circle cx="22" cy="104" r="7"><animate attributeName="cy" values="104;100;104" dur="4s" repeatCount="indefinite"/></circle>
+                <circle cx="126" cy="103" r="8"><animate attributeName="cy" values="103;98;103" dur="5s" repeatCount="indefinite"/></circle>
+                <circle cx="205" cy="104" r="7"><animate attributeName="cy" values="104;101;104" dur="3.6s" repeatCount="indefinite"/></circle>
+                <circle cx="310" cy="103" r="8"><animate attributeName="cy" values="103;99;103" dur="4.4s" repeatCount="indefinite"/></circle>
+                <circle cx="438" cy="104" r="7"><animate attributeName="cy" values="104;100;104" dur="5.2s" repeatCount="indefinite"/></circle>
+              </g>
+              <!-- PEI brushes -->
+              <g stroke="#4cc3d9" stroke-width="1" opacity=".8">
+                <path d="M4 118v-5M16 118v-6M28 118v-5M46 118v-6M54 118v-5M70 118v-6M80 118v-5M98 118v-6M106 118v-5M122 118v-6M132 118v-5M150 118v-6M158 118v-5M174 118v-6M184 118v-5M200 118v-6M210 118v-5M226 118v-6M236 118v-5M252 118v-6M262 118v-5M278 118v-6M288 118v-5M304 118v-6M314 118v-5M330 118v-6M340 118v-5M356 118v-6M366 118v-5M382 118v-6M392 118v-5M408 118v-6M418 118v-5M434 118v-6M444 118v-5M460 118v-6M470 118v-5M486 118v-6M496 118v-5M512 118v-6M522 118v-5M536 118v-6"/>
+              </g>
+              <!-- skin layer with pores -->
+              <rect x="0" y="118" width="540" height="13" fill="#bfeaf1"/>
+              <g fill="#021821">
+                <rect x="8" y="118" width="4" height="13"/> <rect x="34" y="118" width="4" height="13"/> <rect x="60" y="118" width="4" height="13"/> <rect x="86" y="118" width="4" height="13"/> <rect x="112" y="118" width="4" height="13"/> <rect x="138" y="118" width="4" height="13"/> <rect x="164" y="118" width="4" height="13"/> <rect x="190" y="118" width="4" height="13"/> <rect x="216" y="118" width="4" height="13"/> <rect x="242" y="118" width="4" height="13"/> <rect x="268" y="118" width="4" height="13"/> <rect x="294" y="118" width="4" height="13"/> <rect x="320" y="118" width="4" height="13"/> <rect x="346" y="118" width="4" height="13"/> <rect x="372" y="118" width="4" height="13"/> <rect x="398" y="118" width="4" height="13"/> <rect x="424" y="118" width="4" height="13"/> <rect x="450" y="118" width="4" height="13"/> <rect x="476" y="118" width="4" height="13"/> <rect x="502" y="118" width="4" height="13"/> <rect x="528" y="118" width="4" height="13"/>
+              </g>
+              <!-- porous support with finger-like macrovoids -->
+              <rect x="0" y="131" width="540" height="150" fill="#0d5468"/>
+              <g fill="#021821">
+                <path d="M33 131 C31 165 23 200 25 224 Q36 244 47 224 C49 200 41 165 39 131Z"/>
+                <path d="M85 131 C83 165 75 200 77 240 Q88 260 99 240 C101 200 93 165 91 131Z"/>
+                <path d="M137 131 C135 165 127 200 129 216 Q140 236 151 216 C153 200 145 165 143 131Z"/>
+                <path d="M189 131 C187 165 179 200 181 234 Q192 254 203 234 C205 200 197 165 195 131Z"/>
+                <path d="M241 131 C239 165 231 200 233 244 Q244 264 255 244 C257 200 249 165 247 131Z"/>
+                <path d="M293 131 C291 165 283 200 285 220 Q296 240 307 220 C309 200 301 165 299 131Z"/>
+                <path d="M345 131 C343 165 335 200 337 236 Q348 256 359 236 C361 200 353 165 351 131Z"/>
+                <path d="M397 131 C395 165 387 200 389 228 Q400 248 411 228 C413 200 405 165 403 131Z"/>
+                <path d="M449 131 C447 165 439 200 441 242 Q452 262 463 242 C465 200 457 165 455 131Z"/>
+                <path d="M501 131 C499 165 491 200 493 218 Q504 238 515 218 C517 200 509 165 507 131Z"/>
+              </g>
+              <!-- water passing through pores -->
+              <g fill="#4cc3d9">
+                <circle cx="88" r="2.2"><animate attributeName="cy" values="60;330" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="3.2s" repeatCount="indefinite"/></circle>
+                <circle cx="192" r="2.2"><animate attributeName="cy" values="60;330" dur="3.8s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="3.8s" begin="1s" repeatCount="indefinite"/></circle>
+                <circle cx="244" r="2.2"><animate attributeName="cy" values="60;330" dur="2.9s" begin=".4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="2.9s" begin=".4s" repeatCount="indefinite"/></circle>
+                <circle cx="348" r="2.2"><animate attributeName="cy" values="60;330" dur="3.5s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="3.5s" begin="1.6s" repeatCount="indefinite"/></circle>
+                <circle cx="452" r="2.2"><animate attributeName="cy" values="60;330" dur="3.1s" begin=".8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="3.1s" begin=".8s" repeatCount="indefinite"/></circle>
+              </g>
+              <!-- labels -->
+              <g font-size="11" fill="#bfeaf1">
+                <text x="10" y="22" fill="#4cc3d9" letter-spacing="2">FEED</text>
+                <text x="530" y="24" text-anchor="end">BSA foulants retained</text>
+                <text x="530" y="52" text-anchor="end">PEI-grafted hydrophilic surface</text>
+                <text x="10" y="58">PES/PVDF selective skin</text>
+                <text x="530" y="318" text-anchor="end">Finger-like macrovoids</text>
+                <text x="10" y="318" fill="#4cc3d9" letter-spacing="2">PERMEATE ↓</text>
+              </g>
+              <g stroke="#bfeaf1" stroke-width=".8" opacity=".6" fill="none">
+                <path d="M440 30 L438 94"/>
+                <path d="M486 58 L486 110"/>
+                <path d="M60 64 L66 117"/>
+                <path d="M420 306 L452 250"/>
+              </g>
+            </svg>
           </div>
-          <div>
-            <h3>Anti-fouling ultrafiltration membranes</h3>
-            <p>Membranes clog. I engineer surfaces that push back.</p>
-            <ul>
-              <li>Fabricated PES/PVDF blend membranes by wet phase inversion across four blend ratios to find the most stable and permeable formulation.</li>
-              <li>Modified surfaces with PEI and NaOH hydrolysis to tune hydrophilicity and fouling resistance.</li>
-              <li>Measured water permeability plus BSA and dye rejection in dead end cells using resistance in series modeling.</li>
-              <li>Characterized structure with porometry, FTIR, SEM, TGA and tensile testing.</li>
-            </ul>
-            <div class="chips"><span>Phase inversion</span><span>PES/PVDF</span><span>PEI modification</span><span>Flux recovery</span><span>SEM</span><span>FTIR</span></div>
+          <figcaption><b>Fig. 3</b>Schematic cross section of an asymmetric membrane formed by phase inversion. A thin selective skin sits on a porous support with finger-like macrovoids.</figcaption>
+        </figure>
+      </article>
+
+      <!-- Project B -->
+      <article class="project flip">
+        <div class="reveal">
+          <div class="meta"><span class="role">Research Lead</span><span>Funded by H&amp;M Foundation</span><span>Nov 2025 to present</span></div>
+          <h3>Bio-superabsorbent hydrogels from sugarcane bagasse</h3>
+          <p class="summary">Superabsorbents in hygiene products are petroleum derived and resist biodegradation. This project builds a plant based alternative from an abundant agricultural residue.</p>
+          <dl class="methods">
+            <dt>Extraction</dt><dd>Cellulose isolated by alkaline hydrogen peroxide pulping (3% H₂O₂, pH 11.5, 40 °C).</dd>
+            <dt>Synthesis</dt><dd>Carboxymethyl cellulose through isopropanol/NaOH alkalization and MCA etherification at 60 °C.</dd>
+            <dt>Crosslinking</dt><dd>Citric acid with a sodium hypophosphite catalyst yielding 11 to 13 g/g absorbency in DI water.</dd>
+            <dt>Validation</dt><dd>FTIR confirmation of conversion and EDXRF screening of residual chlorine for hygiene grade safety.</dd>
+          </dl>
+        </div>
+        <figure class="figure reveal">
+          <div class="plate scroll-x">
+            <svg viewBox="0 0 660 250" font-family="IBM Plex Sans, sans-serif" role="img" aria-label="Process flow from sugarcane bagasse to Bio-SAP hydrogel">
+              <defs>
+                <marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#4cc3d9"/></marker>
+              </defs>
+              <!-- pipes -->
+              <g stroke="#4cc3d9" stroke-width="2" fill="none">
+                <path class="pfd-pipe" d="M92 102 H118" marker-end="url(#arw)"/>
+                <path class="pfd-pipe" d="M224 102 H270" marker-end="url(#arw)"/>
+                <path class="pfd-pipe" d="M376 102 H422" marker-end="url(#arw)"/>
+                <path class="pfd-pipe" d="M528 102 H576" marker-end="url(#arw)"/>
+              </g>
+              <g stroke="#bfeaf1" stroke-width="1.2" fill="none" stroke-dasharray="3 4" opacity=".7">
+                <path d="M618 126 V212 H478"/>
+              </g>
+              <!-- feed -->
+              <rect x="4" y="78" width="88" height="48" rx="24" fill="#0d5468" stroke="#bfeaf1" stroke-width="1"/>
+              <text x="48" y="98" text-anchor="middle" font-size="12" fill="#eef6f8">Sugarcane</text>
+              <text x="48" y="114" text-anchor="middle" font-size="12" fill="#eef6f8">bagasse</text>
+              <!-- units -->
+              <g fill="#06303f" stroke="#4cc3d9" stroke-width="1.2">
+                <rect x="120" y="72" width="104" height="60" rx="3"/>
+                <rect x="272" y="72" width="104" height="60" rx="3"/>
+                <rect x="424" y="72" width="104" height="60" rx="3"/>
+              </g>
+              <g font-size="13" fill="#eef6f8" text-anchor="middle" font-weight="500">
+                <text x="172" y="100">AHP Pulping</text>
+                <text x="324" y="100">Etherification</text>
+                <text x="476" y="100">Crosslinking</text>
+              </g>
+              <g font-size="9.5" fill="#4cc3d9" text-anchor="middle" font-family="IBM Plex Mono, monospace" letter-spacing="1">
+                <text x="172" y="118">U-101</text><text x="324" y="118">R-201</text><text x="476" y="118">R-301</text>
+              </g>
+              <g font-size="10" fill="#bfeaf1" text-anchor="middle" font-family="IBM Plex Mono, monospace" opacity=".85">
+                <text x="172" y="152">3% H₂O₂ · pH 11.5</text><text x="172" y="166">40 °C</text>
+                <text x="324" y="152">NaOH/IPA · MCA</text><text x="324" y="166">60 °C</text>
+                <text x="476" y="152">Citric acid</text><text x="476" y="166">SHP catalyst</text>
+              </g>
+              <g font-size="9" fill="#bfeaf1" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-style="italic">
+                <text x="246" y="90">cellulose</text><text x="398" y="90">CMC</text>
+              </g>
+              <!-- product -->
+              <rect x="578" y="78" width="80" height="48" rx="24" fill="#4cc3d9"/>
+              <text x="618" y="98" text-anchor="middle" font-size="12.5" fill="#021821" font-weight="600">Bio-SAP</text>
+              <text x="618" y="114" text-anchor="middle" font-size="8.5" fill="#021821" font-family="IBM Plex Mono, monospace">11 to 13 g/g</text>
+              <!-- QC -->
+              <rect x="286" y="196" width="192" height="32" rx="3" fill="none" stroke="#bfeaf1" stroke-width="1" stroke-dasharray="3 4"/>
+              <text x="382" y="216" text-anchor="middle" font-size="10.5" fill="#bfeaf1" font-family="IBM Plex Mono, monospace">QC · FTIR · EDXRF</text>
+              <text x="4" y="30" font-size="11" fill="#4cc3d9" font-family="IBM Plex Mono, monospace" letter-spacing="2">PROCESS FLOW</text>
+            </svg>
           </div>
-        </article>
+          <figcaption><b>Fig. 4</b>Process route from sugarcane bagasse to a crosslinked Bio-SAP hydrogel with quality control by FTIR and EDXRF.</figcaption>
+        </figure>
+      </article>
+    </div>
+  </section>
 
-        <article class="study reveal">
-          <div class="meta">
-            <span class="role">Research Lead</span><br>
-            Nov 2025 → Present<br>
-            Funded by H&amp;M Foundation
+  <!-- ================= §3 HONOURS ================= -->
+  <section class="block" id="honours">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="no">§3</span>Presentations and Honours<span class="rule"></span></div>
+      <h2 class="reveal">Work that has been presented and <em>peer judged</em>.</h2>
+
+      <ol class="refs">
+        <li class="reveal">
+          <div class="cite">
+            <b>Emon, E. A. B.</b>, et al.
+            <span class="title">Rice Husk Biochar/Alginate Composite as a Low Cost Photothermal Material for Solar Interfacial Water Evaporation.</span>
+            <i>Poster, 3rd Student Research Conference.</i> Leading University, Sylhet. Aug 2026.
+            <span class="note">Includes a systematic review of photothermal design metrics and a model of evaporation efficiency against material cost.</span>
           </div>
-          <div>
-            <h3>Bio superabsorbents from sugarcane waste</h3>
-            <p>Diapers depend on fossil based polymers. We are growing a replacement from bagasse.</p>
-            <ul>
-              <li>Extracted purified cellulose from sugarcane bagasse through alkaline hydrogen peroxide pulping.</li>
-              <li>Synthesized carboxymethyl cellulose and crosslinked it with citric acid into Bio-SAP hydrogels.</li>
-              <li>Reached 11 to 13 g/g absorbency in deionized water.</li>
-              <li>Verified conversion by FTIR and confirmed hygiene grade safety with EDXRF chlorine analysis.</li>
-            </ul>
-            <div class="chips"><span>Cellulose extraction</span><span>CMC synthesis</span><span>Citric acid crosslinking</span><span>EDXRF</span></div>
+          <span class="honour"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8z"/></svg>2nd Best Poster</span>
+        </li>
+        <li class="reveal">
+          <div class="cite">
+            <b>Emon, E. A. B.</b>, et al.
+            <span class="title">Integration of Microalgal Cultivation for Simultaneous Industrial Wastewater Remediation and Biodiesel Feedstock Production.</span>
+            <i>National Poster Competition, Nature Conservation Initiative.</i> Jahangirnagar University, Dhaka. Nov 2025.
+            <span class="note">Evaluates cultivation parameters, lipid accumulation models and nutrient removal efficiency.</span>
           </div>
-        </article>
-
-      </div>
+          <span class="honour"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8z"/></svg>1st Runner Up</span>
+        </li>
+        <li class="reveal">
+          <div class="cite">
+            <b>Emon, E. A. B.</b>, et al.
+            <span class="title">Bio-Desalination via Microalgal Dynamics: A Conceptual Framework for Mitigating Scarcity in Coastal Bangladesh.</span>
+            <i>National Coastal Convention Poster Competition.</i> Dhaka. Dec 2025.
+            <span class="note">Synthesises microalgal ion uptake kinetics and osmotic stress mechanisms for coastal water treatment.</span>
+          </div>
+          <span class="honour"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8z"/></svg>National Finalist</span>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <!-- ================= 03 RECOGNITION ================= -->
-  <section class="block" id="recognition">
+  <!-- ================= §4 EXPERIENCE ================= -->
+  <section class="block" id="experience">
     <div class="wrap">
-      <div class="label reveal"><span class="num">03</span>Recognition</div>
-      <h2 class="reveal">Ideas that held up in front of a <em>jury</em>.</h2>
+      <div class="sec-head reveal"><span class="no">§4</span>Experience<span class="rule"></span></div>
+      <h2 class="reveal">From the laboratory bench to the <em>plant floor</em>.</h2>
 
-      <div class="posters">
-        <div class="poster reveal">
-          <span class="award">2nd Best Poster</span>
-          <h3>Rice Husk Biochar/Alginate Composite as a Low Cost Photothermal Material for Solar Interfacial Water Evaporation</h3>
-          <p>3rd Student Research Conference<br>Leading University · Aug 2026</p>
+      <div class="log">
+        <div class="entry reveal">
+          <div class="stamp">2026.10<small>Training</small></div>
+          <div><h3>Industrial Trainee</h3><div class="org">Training Institute for Chemical Industries · Narshingdi</div></div>
+          <p>Four week intensive programme. Operated pilot scale heat exchangers, distillation columns and CSTRs with exposure to process control instrumentation, sensor calibration and plant safety.</p>
         </div>
-        <div class="poster reveal">
-          <span class="award">1st Runner Up</span>
-          <h3>Microalgal Cultivation for Industrial Wastewater Remediation and Biodiesel Feedstock Production</h3>
-          <p>NCI National Poster Competition<br>Jahangirnagar University · Nov 2025</p>
+        <div class="entry reveal">
+          <div class="stamp">2025.12<small>Training</small></div>
+          <div><h3>Industrial Trainee</h3><div class="org">Super Petrochemical Limited · Chittagong</div></div>
+          <p>Technical exposure to refinery fractionation, unit operations, quality control methods and hazardous chemical handling in an active commercial facility.</p>
         </div>
-        <div class="poster reveal">
-          <span class="award">National Finalist</span>
-          <h3>Bio-Desalination via Microalgal Dynamics for Water Scarcity in Coastal Bangladesh</h3>
-          <p>National Coastal Convention<br>Dhaka · Dec 2025</p>
+        <div class="entry reveal">
+          <div class="stamp">2025.06 → now<small>Venture</small></div>
+          <div><h3>Co-Founder and R&amp;D Lead</h3><div class="org">EcoNappy · Bio-superabsorbent polymers</div></div>
+          <p>Leads the chemical research roadmap for scaling bagasse derived superabsorbents. Secured equity free MVP funding and incubation from the H&amp;M Foundation and Needle Innovation Challenge 3.0.</p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= 04 JOURNEY ================= -->
-  <section class="block research-bg" id="journey">
-    <div class="wrap">
-      <div class="label reveal"><span class="num">04</span>Flow</div>
-      <h2 class="reveal">From lab bench to <em>plant floor</em>.</h2>
-
-      <div class="river" id="river">
-        <div class="stream"><i id="streamFill"></i></div>
-
-        <div class="stop reveal">
-          <span class="when">OCT 2026</span>
-          <h3>Industrial Trainee</h3>
-          <p class="where">Training Institute for Chemical Industries · Narshingdi</p>
-          <p>Four weeks operating pilot scale heat exchangers, distillation columns and CSTRs. Hands on with process control, sensor calibration and plant safety.</p>
-        </div>
-
-        <div class="stop reveal">
-          <span class="when">DEC 2025</span>
-          <h3>Industrial Trainee</h3>
-          <p class="where">Super Petrochemical Limited · Chittagong</p>
-          <p>A week inside an active refinery observing fractionation columns, quality control and hazardous chemical handling.</p>
-        </div>
-
-        <div class="stop reveal">
-          <span class="when">JUN 2025 → PRESENT</span>
-          <h3>Co-Founder and R&amp;D Lead</h3>
-          <p class="where">EcoNappy · Bio-superabsorbent venture</p>
-          <p>Directing the research roadmap that scales bagasse into biodegradable absorbents. Secured equity free MVP funding and incubation through the H&amp;M Foundation and Needle Innovation Challenge 3.0.</p>
-        </div>
-
-        <div class="stop reveal">
-          <span class="when">MAY 2025 → DEC 2025</span>
-          <h3>Senior Executive</h3>
-          <p class="where">SUST Student Chapter of AIChE</p>
-          <p>Led editorial direction and design for the chapter's first newsletter, reaching more than 200 members.</p>
+        <div class="entry reveal">
+          <div class="stamp">2025.05 → 2025.12<small>Leadership</small></div>
+          <div><h3>Senior Executive</h3><div class="org">SUST Student Chapter of AIChE</div></div>
+          <p>Directed editorial content and design of the chapter's inaugural newsletter for more than 200 chemical engineering students.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= 05 TOOLKIT ================= -->
-  <section class="block" id="toolkit">
+  <!-- ================= §5 METHODS ================= -->
+  <section class="block" id="methods">
     <div class="wrap">
-      <div class="label reveal"><span class="num">05</span>Toolkit</div>
-      <h2 class="reveal">The <em>tools</em> I reach for.</h2>
+      <div class="sec-head reveal"><span class="no">§5</span>Methods and Instrumentation<span class="rule"></span></div>
+      <h2 class="reveal">A working table of <em>techniques</em>.</h2>
 
-      <div class="toolkit">
-        <div class="kit reveal">
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s6 6.6 6 11.3a6 6 0 0 1-12 0c0-4.7 6-11.3 6-11.3z"/></svg></div>
-          <h3>Membranes and Separations</h3>
-          <ul>
-            <li>Phase inversion casting</li>
-            <li>Polymer solution chemistry</li>
-            <li>Dead end filtration rigs</li>
-            <li>Anti-fouling strategies</li>
-            <li>Chemical crosslinking</li>
-          </ul>
-        </div>
-        <div class="kit reveal">
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg></div>
-          <h3>Characterization</h3>
-          <ul>
-            <li>Scanning Electron Microscopy</li>
-            <li>FTIR Spectroscopy</li>
-            <li>Thermogravimetric Analysis</li>
-            <li>Capillary Flow Porometry</li>
-            <li>Universal Testing Machine</li>
-          </ul>
-        </div>
-        <div class="kit reveal">
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-6"/></svg></div>
-          <h3>Simulation and Modeling</h3>
-          <ul>
-            <li>MATLAB and Simulink</li>
-            <li>Aspen Plus (basic)</li>
-            <li>Aspen HYSYS (basic)</li>
-            <li>Python (basic)</li>
-          </ul>
-        </div>
+      <div class="legend reveal">
+        <span><i style="background:var(--water)"></i>Separations</span>
+        <span><i style="background:var(--current)"></i>Characterization</span>
+        <span><i style="background:var(--kelp)"></i>Computation</span>
       </div>
 
-      <p class="coursework reveal"><b>Coursework</b>Mass Transfer · Reaction Engineering · Fluid Dynamics · Thermodynamics · Polymer Characterization · Polymer Processing</p>
+      <div class="elements reveal">
+        <div class="el sep"><div class="n">01</div><div class="sym">Pi</div><div class="name">Phase inversion casting</div></div>
+        <div class="el sep"><div class="n">02</div><div class="sym">Ps</div><div class="name">Polymer solution chemistry</div></div>
+        <div class="el sep"><div class="n">03</div><div class="sym">Df</div><div class="name">Dead end filtration</div></div>
+        <div class="el sep"><div class="n">04</div><div class="sym">Af</div><div class="name">Anti-fouling design</div></div>
+        <div class="el sep"><div class="n">05</div><div class="sym">Xl</div><div class="name">Chemical crosslinking</div></div>
+        <div class="el char"><div class="n">06</div><div class="sym">Sm</div><div class="name">Scanning electron microscopy</div></div>
+        <div class="el char"><div class="n">07</div><div class="sym">Ir</div><div class="name">FTIR spectroscopy</div></div>
+        <div class="el char"><div class="n">08</div><div class="sym">Tg</div><div class="name">Thermogravimetric analysis</div></div>
+        <div class="el char"><div class="n">09</div><div class="sym">Cp</div><div class="name">Capillary flow porometry</div></div>
+        <div class="el char"><div class="n">10</div><div class="sym">Ut</div><div class="name">Universal testing machine</div></div>
+        <div class="el char"><div class="n">11</div><div class="sym">Xf</div><div class="name">EDXRF analysis</div></div>
+        <div class="el comp"><div class="n">12</div><div class="sym">Ml</div><div class="name">MATLAB</div></div>
+        <div class="el comp"><div class="n">13</div><div class="sym">Sk</div><div class="name">Simulink</div></div>
+        <div class="el comp"><div class="n">14<em>basic</em></div><div class="sym">Ap</div><div class="name">Aspen Plus</div></div>
+        <div class="el comp"><div class="n">15<em>basic</em></div><div class="sym">Hy</div><div class="name">Aspen HYSYS</div></div>
+        <div class="el comp"><div class="n">16<em>basic</em></div><div class="sym">Py</div><div class="name">Python</div></div>
+      </div>
+
+      <div class="coursework reveal">
+        <b>Coursework</b>
+        <span>Mass Transfer · Chemical Reaction Engineering · Fluid Dynamics · Thermodynamics · Polymer Characterization · Polymer Processing</span>
+      </div>
     </div>
   </section>
 
-  <!-- ================= 06 CONTACT ================= -->
-  <section class="contact" id="contact">
-    <div class="waves" aria-hidden="true">
-      <svg class="w3" viewBox="0 0 2880 140" preserveAspectRatio="none"><path fill="#f2f5f1" d="M0 105 C240 85 480 85 720 105 S1200 125 1440 105 S1920 85 2160 105 S2640 125 2880 105 V140 H0Z"/></svg>
-    </div>
-    <div class="wrap">
-      <div class="label reveal"><span class="num">06</span>Confluence</div>
-      <h2 class="reveal">Let's build something <em>cleaner</em>.</h2>
+  </main>
 
-      <div class="lines reveal">
+  <!-- ================= §6 CORRESPONDENCE ================= -->
+  <section class="contact" id="correspondence">
+    <div class="ripples" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="no">§6</span>Correspondence<span class="rule"></span></div>
+      <h2 class="reveal">Open to research collaboration and <em>graduate opportunities</em>.</h2>
+
+      <div class="channels reveal">
         <a href="mailto:emtiaza65@gmail.com"><small>Email</small><span>emtiaza65@gmail.com</span></a>
-        <a href="https://linkedin.com/in/emtiaz-ahammed-emon" target="_blank"><small>LinkedIn</small><span>emtiaz-ahammed-emon</span></a>
+        <a href="https://linkedin.com/in/emtiaz-ahammed-emon" target="_blank" rel="noopener"><small>LinkedIn</small><span>emtiaz-ahammed-emon</span></a>
         <a href="cv.pdf" target="_blank"><small>Curriculum Vitae</small><span>Download PDF →</span></a>
       </div>
 
-      <p class="refs">Academic references available on request.</p>
+      <p class="foot-note">Academic references are available on request.</p>
 
       <footer>
         <span>© 2026 Emtiaz Ahammed Bhutian Emon</span>
-        <span>Designed in Sylhet · Where rivers meet tea gardens</span>
+        <span>Received 2025 · Revised continuously</span>
+        <span>Sylhet, Bangladesh</span>
       </footer>
     </div>
   </section>
 
-  <!-- Small animations (no need to edit) -->
+  <!-- Site behaviour: live membrane, menu, fade-in. No need to edit. -->
   <script>
-    // Menu background after scrolling
-    const nav = document.getElementById('nav');
-    const onScroll = () => {
-      nav.classList.toggle('scrolled', window.scrollY > 60);
-      // River timeline fills as you scroll
-      const river = document.getElementById('river');
-      const fill = document.getElementById('streamFill');
-      const r = river.getBoundingClientRect();
-      const progress = (window.innerHeight * 0.7 - r.top) / r.height;
-      fill.style.height = Math.max(0, Math.min(1, progress)) * 100 + '%';
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
+/* =========================================================
+   Site behaviour. You do not need to edit this file.
+   1. Live membrane simulation in the hero (Fig. 1)
+   2. Menu style on scroll and the side index
+   3. Fade in on scroll
+   ========================================================= */
 
-    // Fade sections in
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+(() => {
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- 1. Membrane simulation ---------- */
+  const hero = document.getElementById('top');
+  const content = document.getElementById('heroContent');
+  const canvas = document.getElementById('membrane');
+  const ctx = canvas.getContext('2d');
+  const outWater = document.getElementById('cntWater');
+  const outFoul = document.getElementById('cntFoul');
+
+  let W, H, dpr, memY, skinH = 9, supH = 64, poreGap = 16, pores = [], voids = [];
+  let parts = [], passed = 0, retained = 0;
+  const mouse = { x: -999, y: -999 };
+
+  const rand = (a, b) => a + Math.random() * (b - a);
+
+  function layout() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = hero.clientWidth; H = hero.clientHeight;
+    canvas.width = W * dpr; canvas.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const contentBottom = content.offsetTop + content.offsetHeight - parseFloat(getComputedStyle(content).paddingBottom);
+    memY = Math.max(H * 0.66, contentBottom + 60);
+    hero.style.setProperty('--m', (memY / H * 100).toFixed(1) + '%');
+
+    poreGap = W < 640 ? 13 : 16;
+    pores = [];
+    for (let x = poreGap / 2; x < W; x += poreGap) pores.push(x);
+    voids = [];
+    for (let x = poreGap * 1.5; x < W; x += poreGap * 3) {
+      voids.push({ x, depth: rand(supH * 0.6, supH * 0.95), w: rand(5, 8) });
+    }
+    seed();
+  }
+
+  function spawn(p, top) {
+    p.big = Math.random() < 0.09;
+    p.r = p.big ? rand(3.2, 5.2) : rand(0.9, 1.7);
+    p.x = rand(0, W);
+    p.y = top ? rand(-40, -5) : rand(0, memY - 12);
+    p.vx = 0;
+    p.vy = p.big ? rand(0.25, 0.45) : rand(0.35, 0.8);
+    p.state = 'feed';
+    p.life = 0;
+    p.alpha = top ? 0 : 1;
+    p.counted = false;
+    return p;
+  }
+
+  function seed() {
+    const n = Math.round(Math.min(320, (W * memY) / 4200));
+    parts = Array.from({ length: n }, () => spawn({}, false));
+  }
+
+  function nearestPore(x) {
+    const i = Math.round((x - poreGap / 2) / poreGap);
+    return pores[Math.max(0, Math.min(pores.length - 1, i))];
+  }
+
+  function step(dt) {
+    const skinTop = memY;
+    for (const p of parts) {
+      p.alpha = Math.min(1, p.alpha + 0.02 * dt);
+
+      // cursor disturbance in the feed
+      const dx = p.x - mouse.x, dy = p.y - mouse.y, d2 = dx * dx + dy * dy;
+      if (p.state === 'feed' && d2 < 9000 && d2 > 1) {
+        const f = (1 - d2 / 9000) * 0.9;
+        const d = Math.sqrt(d2);
+        p.vx += (dx / d) * f; p.y += (dy / d) * f * 0.6 * dt;
+      }
+
+      if (p.state === 'feed') {
+        p.vx += rand(-0.06, 0.06);
+        p.vx *= 0.95;
+        p.x += p.vx * dt;
+        p.y += p.vy * dt;
+        if (p.x < 0) p.x += W; if (p.x > W) p.x -= W;
+
+        if (p.y + p.r >= skinTop) {
+          if (p.big) {
+            // rejected: concentration polarisation then back diffusion
+            p.y = skinTop - p.r;
+            p.state = 'held';
+            p.life = rand(240, 620);
+            if (!p.counted) { retained++; p.counted = true; }
+          } else {
+            const px = nearestPore(p.x);
+            if (Math.abs(px - p.x) < 1.2) { p.x = px; p.state = 'pore'; }
+            else { p.x += (px - p.x) * 0.25 * dt; p.y = skinTop - p.r; }
+          }
+        }
+      } else if (p.state === 'held') {
+        p.x += rand(-0.25, 0.25) * dt;
+        p.y = skinTop - p.r + Math.sin((p.life + p.x) * 0.05) * 0.6;
+        p.life -= dt;
+        if (p.life <= 0) { p.state = 'lift'; p.vy = -rand(0.3, 0.6); }
+      } else if (p.state === 'lift') {
+        p.y += p.vy * dt; p.x += rand(-0.3, 0.3);
+        p.alpha -= 0.006 * dt;
+        if (p.alpha <= 0 || p.y < 0) spawn(p, true);
+      } else if (p.state === 'pore') {
+        p.y += 1.6 * dt;
+        if (p.y > skinTop + skinH) { p.state = 'perm'; p.vy = rand(0.7, 1.3); passed++; }
+      } else if (p.state === 'perm') {
+        p.y += p.vy * dt;
+        p.x += rand(-0.15, 0.15) * dt;
+        p.alpha -= 0.006 * dt;
+        if (p.y > H || p.alpha <= 0) spawn(p, true);
+      }
+    }
+  }
+
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    const skinTop = memY;
+
+    // porous support with finger-like macrovoids
+    const supTop = skinTop + skinH;
+    const g = ctx.createLinearGradient(0, supTop, 0, supTop + supH);
+    g.addColorStop(0, 'rgba(76,195,217,0.28)');
+    g.addColorStop(1, 'rgba(76,195,217,0.04)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, supTop, W, supH);
+    ctx.fillStyle = 'rgba(2,24,33,0.55)';
+    for (const v of voids) {
+      ctx.beginPath();
+      ctx.moveTo(v.x - 1.5, supTop);
+      ctx.bezierCurveTo(v.x - v.w * 0.4, supTop + v.depth * 0.4, v.x - v.w, supTop + v.depth * 0.75, v.x, supTop + v.depth);
+      ctx.bezierCurveTo(v.x + v.w, supTop + v.depth * 0.75, v.x + v.w * 0.4, supTop + v.depth * 0.4, v.x + 1.5, supTop);
+      ctx.closePath();
+      ctx.fill();
+    }
+
+    // selective skin with pores
+    ctx.fillStyle = 'rgba(191,234,241,0.78)';
+    ctx.fillRect(0, skinTop, W, skinH);
+    ctx.fillStyle = '#06303f';
+    for (const x of pores) ctx.fillRect(x - 1.3, skinTop, 2.6, skinH);
+
+    // particles
+    for (const p of parts) {
+      if (p.alpha <= 0) continue;
+      ctx.globalAlpha = Math.max(0, p.alpha);
+      if (p.big) {
+        ctx.fillStyle = 'rgba(214,168,102,0.18)';
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r * 2.2, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#d6a866';
+      } else {
+        ctx.fillStyle = p.state === 'perm' || p.state === 'pore' ? '#eafcff' : 'rgba(191,234,241,0.75)';
+      }
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    // labels
+    ctx.font = '500 10px "IBM Plex Mono", monospace';
+    ctx.fillStyle = 'rgba(76,195,217,0.9)';
+    ctx.textAlign = 'right';
+    if (W > 700) {
+      ctx.fillText('FEED  ↓', W - 40, skinTop - 26);
+      ctx.fillText('SELECTIVE SKIN', W - 40, skinTop + skinH + 16);
+      ctx.fillStyle = 'rgba(2,24,33,0.7)';
+      ctx.fillText('PERMEATE', W - 40, supTop + supH + 26);
+    }
+  }
+
+  let last = performance.now(), running = true, tick = 0;
+  function loop(now) {
+    const dt = Math.min(2.5, (now - last) / 16.67);
+    last = now;
+    if (running) {
+      step(dt); draw();
+      if (++tick % 20 === 0) { outWater.textContent = passed.toLocaleString(); outFoul.textContent = retained.toLocaleString(); }
+    }
+    requestAnimationFrame(loop);
+  }
+
+  layout();
+  if (reduceMotion) { for (let i = 0; i < 200; i++) step(1); draw(); }
+  else requestAnimationFrame(loop);
+
+  let rt;
+  window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(layout, 150); });
+  document.fonts && document.fonts.ready.then(layout);
+
+  hero.addEventListener('pointermove', e => {
+    const r = canvas.getBoundingClientRect();
+    mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
+  });
+  hero.addEventListener('pointerleave', () => { mouse.x = mouse.y = -999; });
+
+  // pause when the hero is off screen or the tab is hidden
+  new IntersectionObserver(([e]) => { running = e.isIntersecting; }).observe(hero);
+  document.addEventListener('visibilitychange', () => { running = !document.hidden; last = performance.now(); });
+
+  /* ---------- 2. Menu and side index ---------- */
+  const nav = document.getElementById('nav');
+  const index = document.getElementById('index');
+  const onScroll = () => {
+    const past = window.scrollY > hero.offsetHeight - 80;
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+    index.classList.toggle('visible', past);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const links = [...index.querySelectorAll('a')];
+  const secObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  links.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) secObs.observe(s); });
+
+  /* ---------- 3. Reveal on scroll ---------- */
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+})();
+
   </script>
 </body>
 </html>
