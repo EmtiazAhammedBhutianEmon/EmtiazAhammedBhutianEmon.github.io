@@ -404,3 +404,59 @@ footer {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------------- §2 Research interests (three threads) ---------------- */
+.threads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.thread {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
+  display: flex; flex-direction: column;
+  transition: transform .4s, box-shadow .4s;
+}
+.thread:hover { transform: translateY(-6px); box-shadow: 0 30px 50px -30px rgba(3, 105, 161, .5); }
+.thread .viz { background: linear-gradient(160deg, #0c4a6e, #075985); aspect-ratio: 2 / 1; }
+.thread .viz svg { width: 100%; height: 100%; display: block; }
+.thread .body { padding: 24px 24px 26px; display: flex; flex-direction: column; flex: 1; }
+.thread .tno { font-family: var(--mono); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--water); }
+.thread h3 { font-family: var(--serif); font-weight: 400; font-size: 1.6rem; line-height: 1.15; color: var(--abyss); margin: 6px 0 10px; }
+.thread p { font-size: .95rem; color: var(--ink-soft); margin-bottom: 20px; }
+.status {
+  margin-top: auto; align-self: flex-start;
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--mono); font-size: .68rem; letter-spacing: .04em; color: var(--ink);
+  padding: 6px 12px; border-radius: 100px; background: var(--mist); border: 1px solid var(--line);
+}
+.status i { width: 8px; height: 8px; border-radius: 50%; }
+.status.on i { background: #10b981; animation: ping 2.2s infinite; }
+.status.dev i { background: var(--sand); animation: ping 2.2s infinite; }
+
+/* ---------------- §6 Beyond the CV ---------------- */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: -26px 0 30px; }
+.filters button {
+  font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase;
+  padding: 8px 14px; border-radius: 100px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink-soft);
+  transition: background .25s, color .25s, border-color .25s;
+}
+.filters button em { font-style: normal; color: var(--water); margin-left: 4px; }
+.filters button:hover { border-color: var(--water); color: var(--water); }
+.filters button.on { background: var(--water); border-color: var(--water); color: #fff; }
+.filters button.on em { color: var(--foam); }
+.notes { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.milestone {
+  position: relative; padding: 22px 22px 24px; border-radius: 16px;
+  background: var(--paper); border: 1px solid var(--line);
+  transition: transform .35s, box-shadow .35s, border-color .35s;
+}
+.milestone::before {
+  content: ""; position: absolute; left: 22px; right: 22px; top: 0; height: 3px; border-radius: 0 0 3px 3px;
+  background: linear-gradient(90deg, var(--aqua), var(--kelp));
+}
+.milestone:hover { transform: translateY(-4px); border-color: var(--foam); box-shadow: 0 20px 36px -24px rgba(3, 105, 161, .5); }
+.milestone.hidden { display: none; }
+.milestone .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.milestone .yr { font-family: var(--mono); font-size: .78rem; color: var(--water); }
+.milestone .tag { font-family: var(--mono); font-size: .62rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); padding: 3px 9px; border-radius: 100px; background: var(--mist); }
+.milestone h4 { font-family: var(--serif); font-weight: 500; font-size: 1.2rem; line-height: 1.25; color: var(--abyss); margin-bottom: 6px; }
+.milestone p { font-size: .9rem; color: var(--ink-soft); }
+
+@media (max-width: 980px) { .threads { grid-template-columns: 1fr; } .thread .viz { aspect-ratio: 2.4 / 1; } }
