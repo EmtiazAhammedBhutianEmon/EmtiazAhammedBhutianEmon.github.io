@@ -21,7 +21,7 @@
   --line: #cfe6f5;
 
   /* Fonts (also listed in the Google Fonts link in index.html) */
-  --serif: 'Newsreader', Georgia, serif;
+  --serif: 'IBM Plex Sans', system-ui, sans-serif; /* one font everywhere */
   --sans: 'IBM Plex Sans', system-ui, sans-serif;
   --mono: 'IBM Plex Sans', system-ui, sans-serif; /* labels use the body font for a calmer look */
 }
@@ -575,3 +575,80 @@ details.abs summary:hover { color: var(--current); }
 .project { align-items: start; }
 .project .figure { position: sticky; top: 100px; }
 @media (max-width: 980px) { .project .figure { position: static; } }
+
+/* ---------------- Phone polish ---------------- */
+.menu-btn { display: none; }
+@media (max-width: 640px) {
+  /* menu: a quiet button that opens all links */
+  .menu-btn { display: flex; flex-direction: column; justify-content: center; gap: 6px; width: 44px; height: 44px; margin-right: -10px; background: none; border: 0; cursor: pointer; padding: 0 10px; }
+  .menu-btn i { display: block; height: 1.5px; background: var(--abyss); border-radius: 2px; transition: transform .3s; }
+  nav.open .menu-btn i:first-child { transform: translateY(3.75px) rotate(45deg); }
+  nav.open .menu-btn i:last-child { transform: translateY(-3.75px) rotate(-45deg); }
+  nav ul { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: 6px 22px 14px;
+    background: rgba(240, 249, 255, .97); backdrop-filter: blur(14px); box-shadow: 0 10px 24px rgba(11, 58, 91, .08);
+    opacity: 0; transform: translateY(-8px); pointer-events: none; transition: opacity .3s, transform .3s; }
+  nav.open ul { opacity: 1; transform: none; pointer-events: auto; }
+  nav ul li.opt { display: block; }
+  nav ul a { display: block; padding: 13px 0; font-size: .85rem; color: var(--abyss); }
+  nav.open { background: rgba(240, 249, 255, .97); }
+
+  /* calmer spacing, shorter page */
+  section.block { padding: 72px 0; }
+  .hero-content { padding-top: 100px; padding-bottom: 250px; }
+  .contact { padding: 96px 0 40px; }
+  .project { padding: 36px 0; }
+  .portrait { max-width: 280px; margin: 0 auto; }
+  .threads { gap: 36px; }
+
+  /* readable labels */
+  .thread .tno, .milestone .tag, .channels small, .more-title, .project .meta,
+  .methods dt, .booktabs thead th, .legend, .sec-head, .keywords b, .abstract h4,
+  .filters button, .fig-caption, .readout span, .paper-head span, .coursework b, footer span { font-size: .78rem; }
+  .el .n, .el .name { font-size: .75rem; }
+
+  /* comfortable tap targets */
+  details.abs summary { padding: 10px 0; }
+  .filters button { min-height: 40px; }
+  .channels a { padding: 16px 0; }
+
+  /* wide process diagram: tell people it scrolls */
+  .figure .scroll-x[data-hint]::before { content: attr(data-hint) " →"; display: block; font-size: .75rem; color: #bae6fd; margin-bottom: 10px; letter-spacing: .04em; }
+}
+
+/* ---------------- One font, one style, calmer sizes ---------------- */
+em, i, cite { font-style: normal; }
+h2 em { color: inherit; }
+.venue { color: var(--ink); }
+ol.refs li::before { content: none; display: none; }
+ol.refs li { grid-template-columns: 1fr 190px; }
+.el .n { min-height: 1em; }
+
+.hero h1 { font-size: clamp(2.3rem, 5vw, 4.2rem); font-weight: 300; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); font-weight: 300; }
+.contact h2 { font-size: clamp(1.9rem, 4.2vw, 3.4rem); }
+.project h3 { font-size: 1.7rem; font-weight: 400; }
+.thread h3, .log h3 { font-size: 1.3rem; font-weight: 400; }
+.cite .title { font-size: 1.15rem; }
+.more-item h4 { font-size: 1.2rem; }
+.milestone h4 { font-size: 1.08rem; }
+.abstract p { font-size: 1.12rem; line-height: 1.65; }
+.intro-text p.lead { font-size: 1.25rem; }
+.channels span { font-size: 1.15rem; }
+.el .sym { font-size: 1.8rem; font-weight: 300; }
+nav .mark { font-size: 1.1rem; font-weight: 500; }
+body { font-size: 16px; }
+
+@media (max-width: 980px) { ol.refs li { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  body { font-size: 15.5px; }
+  .hero h1 { font-size: 2.15rem; }
+  h2 { font-size: 1.6rem; margin-bottom: 40px; }
+  .contact h2 { font-size: 1.8rem; }
+  .project h3 { font-size: 1.45rem; }
+  .abstract p { font-size: 1.02rem; }
+  .intro-text p.lead { font-size: 1.12rem; }
+}
+.honour { grid-column: auto; }
+@media (max-width: 980px) { .honour { grid-column: 1; justify-self: start; } }
+button, input, select, textarea { font-family: inherit; }
+@media (max-width: 640px) { .legend { margin-top: -10px; } }

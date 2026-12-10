@@ -13,7 +13,7 @@
   <!-- Fonts. To change them pick new ones at fonts.google.com and update the names at the top of style.css -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,7 +21,8 @@
   <!-- ================= MENU ================= -->
   <nav id="nav">
     <a href="#top" class="mark">E. A. B. Emon</a>
-    <ul>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+    <ul id="menuList">
       <li class="opt"><a href="#interests">Interests</a></li>
       <li><a href="#research">Research</a></li>
       <li class="opt"><a href="#honours">Honours</a></li>
@@ -58,7 +59,7 @@
     </div>
 
     <div class="wrap fig-caption">
-      <p><b>Fig. 1</b>Live model of an asymmetric ultrafiltration membrane. Water crosses the selective skin while larger foulants are retained. Move your cursor through the feed to disturb it.</p>
+      <p>Live model of an asymmetric ultrafiltration membrane. Water crosses the selective skin while larger foulants are retained. Move your cursor through the feed to disturb it.</p>
       <div class="readout">
         <span>permeate <em id="cntWater">0</em></span>
         <span>retained <em id="cntFoul">0</em></span>
@@ -68,11 +69,11 @@
 
   <main>
 
-  <!-- ================= INTRODUCTION ================= -->
+  <!-- ================= §1 INTRODUCTION ================= -->
   <section class="block" id="introduction">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="no">§1</span>Introduction<span class="rule"></span></div>
-      <h2 class="reveal">Engineering materials around <em>water</em>.</h2>
+      <div class="sec-head reveal">Introduction<span class="rule"></span></div>
+      <h2 class="reveal">Engineering materials around water.</h2>
 
       <div class="intro">
         <figure class="portrait reveal">
@@ -81,7 +82,7 @@
               <img src="photo.jpg" alt="Portrait of Emtiaz Ahammed Bhutian Emon">
             </div>
           </div>
-          <figcaption><b>Fig. 2</b>The author. Sylhet, Bangladesh.</figcaption>
+          <figcaption>The author. Sylhet, Bangladesh.</figcaption>
         </figure>
 
         <div class="intro-text reveal">
@@ -94,7 +95,7 @@
       </div>
 
       <div class="table-wrap reveal">
-        <p class="caption"><b>Table 1</b>Profile at a glance.</p>
+        <p class="caption">Profile at a glance.</p>
         <table class="booktabs">
           <thead><tr><th>Parameter</th><th>Value</th></tr></thead>
           <tbody>
@@ -110,11 +111,11 @@
     </div>
   </section>
 
-  <!-- ================= RESEARCH INTERESTS ================= -->
+  <!-- ================= §2 RESEARCH INTERESTS ================= -->
   <section class="block" id="interests">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="no">§2</span>Research Interests<span class="rule"></span></div>
-      <h2 class="reveal">Build it. Make it sustainable. <em>Model it first.</em></h2>
+      <div class="sec-head reveal">Research Interests<span class="rule"></span></div>
+      <h2 class="reveal">Build it. Make it sustainable. Model it first.</h2>
 
       <div class="threads">
 
@@ -136,7 +137,6 @@
             </svg>
           </div>
           <div class="body">
-            <span class="tno">Thread 01</span>
             <h3>Membranes</h3>
             <p>Polymer membranes that let clean water through and keep contaminants out. I focus on blend design and surface chemistry that fight fouling.</p>
             <span class="status on">Active · PES/PVDF ultrafiltration</span>
@@ -161,7 +161,6 @@
             </svg>
           </div>
           <div class="body">
-            <span class="tno">Thread 02</span>
             <h3>Sustainable Polymers</h3>
             <p>Turning agricultural residue into functional materials. Cellulose based hydrogels that absorb like plastics and degrade like plants.</p>
             <span class="status on">Active · Bagasse Bio-SAP</span>
@@ -188,7 +187,6 @@
             </svg>
           </div>
           <div class="body">
-            <span class="tno">Thread 03</span>
             <h3>Simulation and Machine Learning</h3>
             <p>Modelling membranes and polymers virtually. Physics guided machine learning and process simulation that predict performance and guide what I build next.</p>
             <span class="status on">Active · Python · ML · BioSTEAM</span>
@@ -199,11 +197,11 @@
     </div>
   </section>
 
-  <!-- ================= RESEARCH ================= -->
+  <!-- ================= §3 RESEARCH ================= -->
   <section class="block" id="research">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="no">§3</span>Research<span class="rule"></span></div>
-      <h2 class="reveal">Experiments and models. One question: how can polymers do <em>more with less</em>?</h2>
+      <div class="sec-head reveal">Research<span class="rule"></span></div>
+      <h2 class="reveal">Experiments and models. One question: how can polymers do more with less?</h2>
 
       <!-- Project A -->
       <article class="project">
@@ -220,7 +218,7 @@
         </div>
         <figure class="figure reveal">
           <div class="plate">
-            <svg viewBox="0 0 540 330" font-family="IBM Plex Mono, monospace" role="img" aria-label="Schematic cross section of an asymmetric membrane">
+            <svg viewBox="0 0 540 330" font-family="IBM Plex Sans, sans-serif" role="img" aria-label="Schematic cross section of an asymmetric membrane">
               <!-- feed water -->
               <g fill="#e0f2fe" opacity=".35">
                 <circle cx="120" cy="40" r="1.6"/><circle cx="210" cy="70" r="1.4"/><circle cx="330" cy="30" r="1.6"/><circle cx="260" cy="90" r="1.3"/><circle cx="160" cy="88" r="1.5"/><circle cx="390" cy="82" r="1.4"/><circle cx="300" cy="60" r="1.2"/><circle cx="60" cy="96" r="1.4"/>
@@ -281,7 +279,7 @@
               </g>
             </svg>
           </div>
-          <figcaption><b>Fig. 3</b>Schematic cross section of an asymmetric membrane formed by phase inversion. A thin selective skin sits on a porous support with finger-like macrovoids.</figcaption>
+          <figcaption>Schematic cross section of an asymmetric membrane formed by phase inversion. A thin selective skin sits on a porous support with finger-like macrovoids.</figcaption>
         </figure>
       </article>
 
@@ -303,7 +301,7 @@
           </details>
         </div>
         <figure class="figure reveal">
-          <div class="plate scroll-x">
+          <div class="plate scroll-x" data-hint="Swipe to see the full route">
             <svg viewBox="0 0 660 250" font-family="IBM Plex Sans, sans-serif" role="img" aria-label="Process flow from sugarcane bagasse to Bio-SAP hydrogel">
               <defs>
                 <marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7dd3fc"/></marker>
@@ -333,35 +331,35 @@
                 <text x="324" y="100">Etherification</text>
                 <text x="476" y="100">Crosslinking</text>
               </g>
-              <g font-size="9.5" fill="#7dd3fc" text-anchor="middle" font-family="IBM Plex Mono, monospace" letter-spacing="1">
+              <g font-size="9.5" fill="#7dd3fc" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" letter-spacing="1">
                 <text x="172" y="118">U-101</text><text x="324" y="118">R-201</text><text x="476" y="118">R-301</text>
               </g>
-              <g font-size="10" fill="#e0f2fe" text-anchor="middle" font-family="IBM Plex Mono, monospace" opacity=".85">
+              <g font-size="10" fill="#e0f2fe" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" opacity=".85">
                 <text x="172" y="152">H₂O₂ · pH 11.5</text><text x="172" y="166">60 °C · 4 h</text>
                 <text x="324" y="152">NaOH · MCA</text><text x="324" y="166">60 °C · 3 h</text>
                 <text x="476" y="152">Citric acid · SHP</text><text x="476" y="166">cured 140 °C</text>
               </g>
-              <g font-size="9" fill="#e0f2fe" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-style="italic">
+              <g font-size="9" fill="#e0f2fe" text-anchor="middle" font-family="IBM Plex Sans, sans-serif">
                 <text x="246" y="90">cellulose</text><text x="398" y="90">CMC</text>
               </g>
               <!-- product -->
               <rect x="578" y="78" width="80" height="48" rx="24" fill="#7dd3fc"/>
               <text x="618" y="98" text-anchor="middle" font-size="12.5" fill="#082f49" font-weight="600">Bio-SAP</text>
-              <text x="618" y="114" text-anchor="middle" font-size="8.5" fill="#082f49" font-family="IBM Plex Mono, monospace">11 to 13 g/g</text>
+              <text x="618" y="114" text-anchor="middle" font-size="8.5" fill="#082f49" font-family="IBM Plex Sans, sans-serif">11 to 13 g/g</text>
               <!-- QC -->
               <rect x="286" y="196" width="192" height="32" rx="3" fill="none" stroke="#e0f2fe" stroke-width="1" stroke-dasharray="3 4"/>
-              <text x="382" y="216" text-anchor="middle" font-size="10.5" fill="#e0f2fe" font-family="IBM Plex Mono, monospace">QC · FTIR · EDXRF</text>
-              <text x="4" y="30" font-size="11" fill="#7dd3fc" font-family="IBM Plex Mono, monospace" letter-spacing="2">PROCESS FLOW</text>
+              <text x="382" y="216" text-anchor="middle" font-size="10.5" fill="#e0f2fe" font-family="IBM Plex Sans, sans-serif">QC · FTIR · EDXRF</text>
+              <text x="4" y="30" font-size="11" fill="#7dd3fc" font-family="IBM Plex Sans, sans-serif" letter-spacing="2">PROCESS FLOW</text>
             </svg>
           </div>
-          <figcaption><b>Fig. 4</b>Process route from sugarcane bagasse to a crosslinked Bio-SAP hydrogel with quality control by FTIR and EDXRF.</figcaption>
+          <figcaption>Process route from sugarcane bagasse to a crosslinked Bio-SAP hydrogel with quality control by FTIR and EDXRF.</figcaption>
         </figure>
       </article>
 
       <!-- Project C: computational -->
       <article class="project">
         <div class="reveal">
-          <div class="meta"><span class="role">Computational study</span><span>Python</span><span>Abstract submitted · International Water Conference 2027</span></div>
+          <div class="meta"><span class="role">Computational study</span><span>Python</span><span>Abstract submitted · Water Futures and Planetary Dialogue</span></div>
           <h3>Physics guided machine learning for RO fouling forecasting</h3>
           <p class="summary">Solar powered reverse osmosis units supply drinking water across coastal Bangladesh, yet fouling goes unmonitored until plants fail. I built an open source Python tool that forecasts fouling and tells operators when to clean.</p>
           <dl class="methods">
@@ -401,7 +399,7 @@
               </g>
             </svg>
           </div>
-          <figcaption><b>Fig. 5</b>Illustrative schematic. The model forecasts flux decline and triggers cleaning only when needed instead of on a fixed calendar.</figcaption>
+          <figcaption>Illustrative schematic. The model forecasts flux decline and triggers cleaning only when needed instead of on a fixed calendar.</figcaption>
         </figure>
       </article>
 
@@ -429,18 +427,18 @@
     </div>
   </section>
 
-  <!-- ================= HONOURS ================= -->
+  <!-- ================= §4 HONOURS ================= -->
   <section class="block" id="honours">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="no">§4</span>Presentations and Honours<span class="rule"></span></div>
-      <h2 class="reveal">Work that has been presented and <em>peer judged</em>.</h2>
+      <div class="sec-head reveal">Presentations and Honours<span class="rule"></span></div>
+      <h2 class="reveal">Work that has been presented and peer judged.</h2>
 
       <ol class="refs">
         <li class="reveal">
           <div class="cite">
             <b>Emon, E. A. B.</b> and Das, A.
             <span class="title">AI Driven Polymer Formulation: Explainable ML and Multi-Objective Bayesian Optimization for Citric Acid Crosslinked CMC Hydrogels.</span>
-            <i>Poster, National AIChE Summit 2026.</i>
+            <span class="venue">Poster, National AIChE Summit 2026.</span>
             <span class="note">Random forest, SHAP and Bayesian optimization applied to bagasse derived hydrogel formulation.</span>
           </div>
           <span class="honour">Poster</span>
@@ -449,7 +447,7 @@
           <div class="cite">
             <b>Emon, E. A. B.</b>, et al.
             <span class="title">Rice Husk Biochar/Alginate Composite as a Low Cost Photothermal Material for Solar Interfacial Water Evaporation.</span>
-            <i>Poster, 3rd Student Research Conference.</i> Leading University, Sylhet. Aug 2026.
+            <span class="venue">Poster, 3rd Student Research Conference.</span> Leading University, Sylhet. Aug 2026.
             <span class="note">Includes a systematic review of photothermal design metrics and a model of evaporation efficiency against material cost.</span>
           </div>
           <span class="honour">2nd Best Poster</span>
@@ -458,7 +456,7 @@
           <div class="cite">
             <b>Emon, E. A. B.</b>, et al.
             <span class="title">Integration of Microalgal Cultivation for Simultaneous Industrial Wastewater Remediation and Biodiesel Feedstock Production.</span>
-            <i>National Poster Competition, Nature Conservation Initiative.</i> Jahangirnagar University, Dhaka. Nov 2025.
+            <span class="venue">National Poster Competition, Nature Conservation Initiative.</span> Jahangirnagar University, Dhaka. Nov 2025.
             <span class="note">Evaluates cultivation parameters, lipid accumulation models and nutrient removal efficiency.</span>
           </div>
           <span class="honour">1st Runner Up</span>
@@ -467,7 +465,7 @@
           <div class="cite">
             <b>Emon, E. A. B.</b>, et al.
             <span class="title">Bio-Desalination via Microalgal Dynamics: A Conceptual Framework for Mitigating Scarcity in Coastal Bangladesh.</span>
-            <i>National Coastal Convention Poster Competition.</i> Dhaka. Dec 2025.
+            <span class="venue">National Coastal Convention Poster Competition.</span> Dhaka. Dec 2025.
             <span class="note">Synthesises microalgal ion uptake kinetics and osmotic stress mechanisms for coastal water treatment.</span>
           </div>
           <span class="honour">National Finalist</span>
@@ -476,11 +474,11 @@
     </div>
   </section>
 
-  <!-- ================= EXPERIENCE ================= -->
+  <!-- ================= §5 EXPERIENCE ================= -->
   <section class="block" id="experience">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="no">§5</span>Experience<span class="rule"></span></div>
-      <h2 class="reveal">From the laboratory bench to the <em>plant floor</em>.</h2>
+      <div class="sec-head reveal">Experience<span class="rule"></span></div>
+      <h2 class="reveal">From the laboratory bench to the plant floor.</h2>
 
       <div class="log">
         <div class="entry reveal">
@@ -507,14 +505,14 @@
     </div>
   </section>
 
-  <!-- ================= BEYOND THE CV =================
+  <!-- ================= §6 BEYOND THE CV =================
        To add an achievement copy one <article class="milestone"> block below and edit it.
        data-cat sets the filter button. Use any word (Award, Competition, Workshop, Volunteering ...).
        New filter buttons appear by themselves. -->
   <section class="block" id="notes">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="no">§6</span>Beyond the CV<span class="rule"></span></div>
-      <h2 class="reveal">Smaller milestones that shaped the <em>bigger work</em>.</h2>
+      <div class="sec-head reveal">Beyond the CV<span class="rule"></span></div>
+      <h2 class="reveal">Smaller milestones that shaped the bigger work.</h2>
 
       <div class="filters reveal" id="filters"></div>
 
@@ -548,11 +546,11 @@
     </div>
   </section>
 
-  <!-- ================= METHODS ================= -->
+  <!-- ================= §7 METHODS ================= -->
   <section class="block" id="methods">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="no">§7</span>Methods and Instrumentation<span class="rule"></span></div>
-      <h2 class="reveal">A working table of <em>techniques</em>.</h2>
+      <div class="sec-head reveal">Methods and Instrumentation<span class="rule"></span></div>
+      <h2 class="reveal">A working table of techniques.</h2>
 
       <div class="legend reveal">
         <span><i style="background:var(--water)"></i>Separations</span>
@@ -561,26 +559,26 @@
       </div>
 
       <div class="elements reveal">
-        <div class="el sep"><div class="n">01</div><div class="sym">Pi</div><div class="name">Phase inversion</div></div>
-        <div class="el sep"><div class="n">02</div><div class="sym">Ps</div><div class="name">Polymer solutions</div></div>
-        <div class="el sep"><div class="n">03</div><div class="sym">Df</div><div class="name">Filtration</div></div>
-        <div class="el sep"><div class="n">04</div><div class="sym">Af</div><div class="name">Anti-fouling design</div></div>
-        <div class="el sep"><div class="n">05</div><div class="sym">Xl</div><div class="name">Chemical crosslinking</div></div>
-        <div class="el char"><div class="n">06</div><div class="sym">Sm</div><div class="name">SEM imaging</div></div>
-        <div class="el char"><div class="n">07</div><div class="sym">Ir</div><div class="name">FTIR</div></div>
-        <div class="el char"><div class="n">08</div><div class="sym">Tg</div><div class="name">TGA</div></div>
-        <div class="el char"><div class="n">09</div><div class="sym">Cp</div><div class="name">Porometry</div></div>
-        <div class="el char"><div class="n">10</div><div class="sym">Ut</div><div class="name">Tensile testing</div></div>
-        <div class="el char"><div class="n">11</div><div class="sym">Xf</div><div class="name">EDXRF analysis</div></div>
-        <div class="el comp"><div class="n">12</div><div class="sym">Mt</div><div class="name">MATLAB</div></div>
-        <div class="el comp"><div class="n">13</div><div class="sym">Sk</div><div class="name">Simulink</div></div>
-        <div class="el comp"><div class="n">14<em>basic</em></div><div class="sym">Ap</div><div class="name">Aspen Plus</div></div>
-        <div class="el comp"><div class="n">15<em>basic</em></div><div class="sym">Hy</div><div class="name">Aspen HYSYS</div></div>
-        <div class="el comp"><div class="n">16</div><div class="sym">Py</div><div class="name">Python</div></div>
-        <div class="el comp"><div class="n">17</div><div class="sym">Ml</div><div class="name">Machine learning</div></div>
-        <div class="el comp"><div class="n">18</div><div class="sym">Bo</div><div class="name">Bayesian optimization</div></div>
-        <div class="el comp"><div class="n">19</div><div class="sym">Xa</div><div class="name">SHAP analysis</div></div>
-        <div class="el comp"><div class="n">20</div><div class="sym">Bs</div><div class="name">BioSTEAM</div></div>
+        <div class="el sep"><div class="n"></div><div class="sym">Pi</div><div class="name">Phase inversion</div></div>
+        <div class="el sep"><div class="n"></div><div class="sym">Ps</div><div class="name">Polymer solutions</div></div>
+        <div class="el sep"><div class="n"></div><div class="sym">Df</div><div class="name">Filtration</div></div>
+        <div class="el sep"><div class="n"></div><div class="sym">Af</div><div class="name">Anti-fouling design</div></div>
+        <div class="el sep"><div class="n"></div><div class="sym">Xl</div><div class="name">Chemical crosslinking</div></div>
+        <div class="el char"><div class="n"></div><div class="sym">Sm</div><div class="name">SEM imaging</div></div>
+        <div class="el char"><div class="n"></div><div class="sym">Ir</div><div class="name">FTIR</div></div>
+        <div class="el char"><div class="n"></div><div class="sym">Tg</div><div class="name">TGA</div></div>
+        <div class="el char"><div class="n"></div><div class="sym">Cp</div><div class="name">Porometry</div></div>
+        <div class="el char"><div class="n"></div><div class="sym">Ut</div><div class="name">Tensile testing</div></div>
+        <div class="el char"><div class="n"></div><div class="sym">Xf</div><div class="name">EDXRF analysis</div></div>
+        <div class="el comp"><div class="n"></div><div class="sym">Mt</div><div class="name">MATLAB</div></div>
+        <div class="el comp"><div class="n"></div><div class="sym">Sk</div><div class="name">Simulink</div></div>
+        <div class="el comp"><div class="n"><em>basic</em></div><div class="sym">Ap</div><div class="name">Aspen Plus</div></div>
+        <div class="el comp"><div class="n"><em>basic</em></div><div class="sym">Hy</div><div class="name">Aspen HYSYS</div></div>
+        <div class="el comp"><div class="n"></div><div class="sym">Py</div><div class="name">Python</div></div>
+        <div class="el comp"><div class="n"></div><div class="sym">Ml</div><div class="name">Machine learning</div></div>
+        <div class="el comp"><div class="n"></div><div class="sym">Bo</div><div class="name">Bayesian optimization</div></div>
+        <div class="el comp"><div class="n"></div><div class="sym">Xa</div><div class="name">SHAP analysis</div></div>
+        <div class="el comp"><div class="n"></div><div class="sym">Bs</div><div class="name">BioSTEAM</div></div>
       </div>
 
       <div class="coursework reveal">
@@ -592,12 +590,12 @@
 
   </main>
 
-  <!-- ================= CORRESPONDENCE ================= -->
+  <!-- ================= §8 CORRESPONDENCE ================= -->
   <section class="contact" id="correspondence">
     <div class="ripples" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="wrap">
-      <div class="sec-head reveal"><span class="no">§8</span>Correspondence<span class="rule"></span></div>
-      <h2 class="reveal">Open to research collaboration and <em>graduate opportunities</em>.</h2>
+      <div class="sec-head reveal">Correspondence<span class="rule"></span></div>
+      <h2 class="reveal">Open to research collaboration and graduate opportunities.</h2>
 
       <div class="channels reveal">
         <a href="mailto:emtiaza65@gmail.com"><small>Email</small><span>emtiaza65@gmail.com</span></a>
@@ -782,7 +780,7 @@
     ctx.globalAlpha = 1;
 
     // labels
-    ctx.font = '500 10px "IBM Plex Mono", monospace';
+    ctx.font = '500 10px "IBM Plex Sans", sans-serif';
     ctx.fillStyle = 'rgba(3,105,161,0.85)';
     ctx.textAlign = 'right';
     if (W > 700) {
@@ -853,6 +851,19 @@
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
   }, { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  /* ---------- Phone menu ---------- */
+  const menuBtn = document.getElementById('menuBtn');
+  const navEl = document.getElementById('nav');
+  if (menuBtn) {
+    menuBtn.addEventListener('click', () => {
+      const open = navEl.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open);
+    });
+    navEl.querySelectorAll('ul a').forEach(a => a.addEventListener('click', () => {
+      navEl.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false);
+    }));
+  }
 })();
 
   </script>
