@@ -652,3 +652,9 @@ body { font-size: 16px; }
 @media (max-width: 980px) { .honour { grid-column: 1; justify-self: start; } }
 button, input, select, textarea { font-family: inherit; }
 @media (max-width: 640px) { .legend { margin-top: -10px; } }
+/* reference numbers back */
+ol.refs li::before { content: "[" counter(ref) "]"; display: block; font-family: var(--mono); color: var(--water); font-size: .9rem; padding-top: 4px; }
+ol.refs li { grid-template-columns: 64px 1fr 190px; }
+.honour { grid-column: 3; }
+@media (max-width: 980px) { ol.refs li { grid-template-columns: 48px 1fr; } .honour { grid-column: 2; } }
+@media (max-width: 640px) { ol.refs li { grid-template-columns: 1fr; } .honour { grid-column: 1; } }
